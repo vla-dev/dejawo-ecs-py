@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dejawo-engine"
+version = "0.1.0"
+description = "An ECS-based game engine with renderer and physics"
+requires-python = ">=3.9"
+dependencies = [
+    "PySDL2==0.9.17",
+    "pysdl2-dll==2.32.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["dejawo_engine*"]
+exclude = ["games*"]
